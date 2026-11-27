@@ -17,3 +17,7 @@ A local Chrome extension for testing YouTube titles and thumbnails in context. I
 4. Use the toggle in the header to pause the swap
 
 Settings are stored locally in `chrome.storage.local`. Images wider than 1280px are scaled down before saving.
+
+## Author
+
+Built by [Hassan Aziz](https://hassandev.me).
